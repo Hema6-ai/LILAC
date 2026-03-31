@@ -1,0 +1,5 @@
+{
+  "name": "ResearchMentor AI",
+  "description": "An intelligent AI-powered research paper learning companion with lilac intelligence.",
+  "requestFramePermissions": ["microphone"]
+}

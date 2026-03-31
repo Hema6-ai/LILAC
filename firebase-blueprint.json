@@ -1,0 +1,41 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "A user of the ResearchMentor AI app.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "The unique ID of the user." },
+        "email": { "type": "string", "format": "email", "description": "The user's email address." },
+        "displayName": { "type": "string", "description": "The user's display name." },
+        "photoURL": { "type": "string", "format": "uri", "description": "The user's profile photo URL." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "When the user profile was created." }
+      },
+      "required": ["uid", "email"]
+    },
+    "Paper": {
+      "title": "Paper",
+      "description": "A research paper analyzed by the user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "The ID of the user who analyzed the paper." },
+        "title": { "type": "string", "description": "The title of the paper." },
+        "domain": { "type": "string", "description": "The research domain." },
+        "content": { "type": "string", "description": "The raw text content of the paper." },
+        "analysis": { "type": "string", "description": "The JSON analysis string." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "When the paper was analyzed." }
+      },
+      "required": ["userId", "title", "analysis"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profile documents."
+    },
+    "/papers/{paperId}": {
+      "schema": "Paper",
+      "description": "Analyzed research papers."
+    }
+  }
+}
