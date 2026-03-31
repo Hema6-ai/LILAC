@@ -46,7 +46,7 @@ Under the hood, ResearchMentor uses an agentic trace system:
 
 ## 🏗️ Architecture & Tech Stack
 
-```mermaid
+
 graph TD
     subgraph Frontend [Frontend Client browser]
         UI[Vanilla JS / HTML / CSS UI]
