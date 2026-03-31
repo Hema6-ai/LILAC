@@ -1,16 +1,3 @@
-<div align="center">
-    <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
-<h1 align="center">ResearchMentor AI 🧠✨</h1>
-
-<p align="center">
-  <b>Your Intelligent Companion for Research Discovery</b><br/>
-  An autonomous Research Intelligence Agent built to read, analyze, and explain complex academic papers.
-</p>
-
----
-
 ## 📖 Overview
 
 **ResearchMentor AI** is an advanced web application designed to break down dense research papers into digestible, interactive, and actionable insights. Whether you are a student trying to understand a complex academic topic, or a researcher comparing multiple papers, ResearchMentor acts as your personal "Professor," simplifying math, generating mind maps, and even creating a narrated presentation on the fly. 
